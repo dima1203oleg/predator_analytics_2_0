@@ -12,7 +12,7 @@ langchain-core==0.3.10
 langchain-ollama>=0.0.3
 opensearch-py==2.7.0
 unstructured==0.15.0
-pdfminer.six==20231228
+pdfminer.six==20251107
 Pillow==10.4.0
 python-docx==1.1.2
 ollama==0.3.2
